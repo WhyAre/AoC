@@ -232,8 +232,8 @@ fn main() {
 mod tests {
     use super::*;
 
-    const INP1: &str = include_str!("../inputs/day16-sample-1.txt");
-    const INP2: &str = include_str!("../inputs/day16-sample-2.txt");
+    const INP1: &str = include_str!("../inputs/day16-1-sample.txt");
+    const INP2: &str = include_str!("../inputs/day16-2-sample.txt");
 
     #[test]
     fn test1() {

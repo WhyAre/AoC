@@ -4,17 +4,13 @@ target/
 # Haskell
 dist-newstyle/
 
-# OCaml
-_build/
-_opam/
-
 # Kotlin
 .gradle/
-.idea/
 .kotlin/
 build/
 local.properties
 
 # Globals
+.idea/
 **/inputs/*
 !**/inputs/*sample.txt
