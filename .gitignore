@@ -1,8 +1,20 @@
-target
-2024/tmp.txt
-2025/_build
-2025/_opam
-2025/inputs/*
-!2025/inputs/
-!2025/inputs/day*-sample.txt
-dist-newstyle
+# Rust
+target/
+
+# Haskell
+dist-newstyle/
+
+# OCaml
+_build/
+_opam/
+
+# Kotlin
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+
+# Globals
+**/inputs/*
+!**/inputs/*sample.txt

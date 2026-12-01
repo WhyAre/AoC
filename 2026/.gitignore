@@ -1,8 +1,0 @@
-.gradle
-.idea
-.kotlin/
-build
-src/**/*.txt
-local.properties
-inputs/*
-!inputs/*.sample.txt
