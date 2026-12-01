@@ -1,21 +1,27 @@
+import java.io.File
+
+private fun part1(input: List<Int>): Int {
+    return input.groupingBy { it }.eachCount()
+        .toList()
+        .sortedByDescending { (_, count) -> count }
+        .take(3)
+        .fold(1) { acc, (id, _) -> acc * id }
+}
+
+private fun part2(input: List<Int>): Int {
+    return input.groupingBy { it }.eachCount()
+        .toList()
+        .sortedBy { (_, count) -> count }
+        .take(3)
+        .fold(1) { acc, (id, _) -> acc * id }
+}
+
 fun main() {
-    fun part1(input: List<String>): Int {
-        return input.size
-    }
+    val testInput = File("inputs/day1.sample.txt").readLines().map { it.toInt() }
+    check(part1(testInput) == 186276)
+    check(part2(testInput) == 193050)
 
-    fun part2(input: List<String>): Int {
-        return input.size
-    }
-
-    // Test if implementation meets criteria from the description, like:
-    check(part1(listOf("test_input")) == 1)
-
-    // Or read a large test input from the `src/Day01_test.txt` file:
-    val testInput = readInput("Day01_test")
-    check(part1(testInput) == 1)
-
-    // Read the input from the `src/Day01.txt` file.
-    val input = readInput("Day01")
-    part1(input).println()
-    part2(input).println()
+    val realInput = File("inputs/day1.txt").readLines().map { it.toInt() }
+    println("Part 1: ${part1(realInput)}")
+    println("Part 2: ${part2(realInput)}")
 }

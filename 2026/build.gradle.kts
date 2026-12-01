@@ -1,5 +1,10 @@
 plugins {
   kotlin("jvm") version "2.4.21"
+  application
+}
+
+application {
+  mainClass = providers.gradleProperty("day").map { "${it}Kt" }.orElse("Day01Kt")
 }
 
 java {
