@@ -3,6 +3,8 @@ use std::fs::File;
 use std::io::BufRead;
 use std::io::BufReader;
 
+const INPUT: &str = concat!(env!("CARGO_MANIFEST_DIR"), "/../inputs/day1.txt");
+
 fn part1(filename: &str) {
     let mut sum: i32 = 0;
     for line in read_to_string(filename).unwrap().lines() {
@@ -31,10 +33,10 @@ fn part1(filename: &str) {
 
 fn main() {
     // Part 1
-    part1("input.txt");
+    part1(INPUT);
 
     // Part 2
-    let file = File::open("input.txt").unwrap();
+    let file = File::open(INPUT).unwrap();
     let reader = BufReader::new(file);
     let lut = [
         "one", "1", "two", "2", "three", "3", "four", "4", "five", "5", "six",
