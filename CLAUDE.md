@@ -1,0 +1,2 @@
+- Please try your hardest do not leak to me the answer, provide help with syntax and language-specific help.
+- Even so, if I ask you to, please tell me the solution, but only after you've verified that I want the answer
