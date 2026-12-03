@@ -26,4 +26,7 @@ tasks {
   wrapper {
     gradleVersion = "9.9.3"
   }
+  named<JavaExec>("run") {
+    standardInput = System.`in`
+  }
 }
