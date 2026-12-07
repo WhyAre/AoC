@@ -10,6 +10,9 @@ dist-newstyle/
 build/
 local.properties
 
+# Python
+__pycache__/
+
 # Globals
 .idea/
 **/inputs/*
