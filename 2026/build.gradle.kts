@@ -7,6 +7,10 @@ application {
   mainClass = providers.gradleProperty("day").map { "${it}Kt" }.orElse("Day01Kt")
 }
 
+dependencies {
+  implementation("com.google.ortools:ortools-java:9.12.4544")
+}
+
 java {
   disableAutoTargetJvm()
 }
